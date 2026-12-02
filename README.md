@@ -2,7 +2,7 @@
 
 A complete, reproducible end-to-end Machine Learning project that classifies password strength into three categories (**Weak**, **Medium**, **Strong**). The model is cleaned, engineered, trained, cross-validated, and exported in **Google Colab**, then served through a **Flask REST API** connected to a responsive **HTML5 / CSS3 / JavaScript** frontend.
 
-**GitHub Repository:** https://github.com/Zainabbatool01/Password-Strength-Checker
+**GitHub Repository:** https://github.com/KhadeejaAqeel/Password-Strength-Checker
 
 ---
 
