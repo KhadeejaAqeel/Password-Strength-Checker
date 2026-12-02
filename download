@@ -1,0 +1,25 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Sensitive password datasets (excluded from public repository)
+data.csv
+dataset/original_dataset.csv
+dataset/cleaned_dataset.csv
+*.csv.bak
+
+# Unrelated reference files & final submission archives
+ML_Project_Report_Momin_Munir_Ahmad_2233346.docx
+Final_Submission/
+*.zip
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
